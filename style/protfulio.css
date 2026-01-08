@@ -1,0 +1,199 @@
+*{margin:0;
+
+}
+.banar{
+  /* background-color: aqua; */
+  height: 809px;
+  width: 100%;
+
+  background-image: url(banner/banner2.png);
+  background-size: cover;
+  position:relative;
+  
+}
+
+.banar .artical{
+position:absolute;
+bottom:300px;
+right:50px;
+  /* border: 2px solid red; */
+  text-align:right;
+}
+ .disin{
+  /* border: 1px solid black; */
+  }
+  .paru{
+     width: 416px;
+  height: 104px;
+  /* border: 1px solid magenta; */
+  font-size: 16px;
+  color:444343;
+  padding-top:24px ;
+  padding-bottom:16px;
+  padding-left:872px;
+  }
+  .bat{
+    background-color:rgb(231, 102, 9);
+    width: 160px;
+    height: 64px;
+  }
+.box{
+  width: 1073px;
+  height: 723px;
+  margin: 0 auto;
+  display: flex;
+  padding: 130px 322px 130px 206px;
+
+}
+.contren{
+ width: 416px;
+ height: 397px;
+ /* border:2px solid red; */
+ padding: 369px 323px 217px 87px;
+}
+.matha{
+  width: 228px;
+  height: 94px;
+  font-size: 35px;
+  /* border: 1px solid blue; */
+}
+.para{
+  width: 416px;
+  height: 104px;
+  /* border: 1px solid magenta; */
+  font-size: 16px;
+  color:444343;
+  padding-top:24px ;
+  padding-bottom: 16px;
+}
+.stap{
+  width:349px;
+  height: 159px;
+  /* border: 1px solid blue; */
+  
+}
+.stop-1{
+  width: 247px;
+  height:26px;
+}
+.stop-2{
+  width: 240px;
+   height:26px;
+}
+.stop-3{
+   height:26px;
+   width: 306px;
+}
+.stop-{
+   height:26px;
+   width: 349px;
+}
+.pic-1{
+  width: 569px;
+  height: 700px;
+  /* border: 1px solid green;
+  background-color: bisque; */
+  border-radius: 100%;
+}
+.pic{
+   padding: 9px;
+   padding: right 50px;
+    height: 898px;
+ 
+}
+
+#box-1{
+padding-top: 130px;
+ width:71%;
+ max-width: 1140px;
+ height: 300px;
+  margin: 0 auto;
+  /* border: 2px solid red; */
+
+}
+.matha-2{
+  display: flex;
+  margin: 0 auto;
+  padding-left: 450px;
+  font-size: 40px;
+
+}
+.skil-box{
+display: flex;
+justify-content: space-around;
+padding-top: 30px;
+}
+#box-3{
+  width: 1140px;
+  height: 300px;
+  /* border: 1px solid green; */
+  margin: 128px auto;
+  background-image: url(../images/gradient2.png),url(../images/watch.png);
+  border-radius: 10px;
+}
+.matha-3{
+  width: 400px;
+ padding-bottom: 10px;
+margin: 59px 617px 35px 64px;
+}
+.boot{
+ 
+ margin-left:  64px;
+}
+#box-4{
+ 
+ width: 100%;
+ background-color: black;
+ display: flex;
+  color: aliceblue;
+}
+.box-9{
+  /* border: 2px solid blue; */
+  width: 485px;
+  margin: 130px 331px 129px 230px;
+  
+  }
+  .matha-9{
+    font-size: 45px;
+    width: 148px;
+    height: 53px;
+   
+  }
+  .para-1{
+    width: 485px;
+    height: 78px;
+font-size: 16px;
+
+  }
+.eml{
+  width: 184px;
+  height: 26px;
+}
+.cll{
+   width: 186px;
+  height: 26px;
+}
+.size-icon{
+   width: 175px;
+  height: 46px;
+}
+.box-8{
+  /* border: 2px solid green; */
+  margin: 130px 229px 242px 331px;
+}
+.matha-6{
+  width: 123px;
+  height: 29px;
+  font-size: 25px;
+  padding-bottom: 31px;
+}
+.farming{
+padding-bottom: 20px;
+}
+.boton{
+   width: 170px;
+   height: 64px;
+   color: chocolate;
+   border-radius: 10px;
+}
+   
